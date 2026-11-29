@@ -105,7 +105,7 @@ un correctif à la fois, sur mon temps libre.</p>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/547869?v=4&s=64" width="32" height="32" alt="Behat"></td>
-    <td><a href="https://github.com/Behat/Behat/pull/1914">[3.x] ci: Fail on deprecations through to the inner Behat runs in one job</a><br><sub><a href="https://github.com/Behat/Behat">Behat/Behat</a> · il y a 5 jours</sub></td>
+    <td><a href="https://github.com/Behat/Behat/pull/1914">[3.x] ci: Fail on deprecations through to the inner Behat runs in one job</a><br><sub><a href="https://github.com/Behat/Behat">Behat/Behat</a> · il y a 6 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
   <tr>
