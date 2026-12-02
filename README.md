@@ -4,9 +4,9 @@
 un correctif à la fois, sur mon temps libre.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PR_mergées-425-8957e5?style=for-the-badge" alt="425 PR mergées">
-  <img src="https://img.shields.io/badge/projets-75-1f6feb?style=for-the-badge" alt="projets">
-  <img src="https://img.shields.io/badge/organisations-32-238636?style=for-the-badge" alt="organisations">
+  <img src="https://img.shields.io/badge/PR_mergées-427-8957e5?style=for-the-badge" alt="427 PR mergées">
+  <img src="https://img.shields.io/badge/projets-76-1f6feb?style=for-the-badge" alt="projets">
+  <img src="https://img.shields.io/badge/organisations-33-238636?style=for-the-badge" alt="organisations">
 </p>
 
 ### 🏆 Là où je contribue le plus
@@ -16,7 +16,7 @@ un correctif à la fois, sur mon temps libre.</p>
     <td align="center" width="25%">
       <a href="https://github.com/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=128" width="64" height="64" alt="symfony"></a><br>
       <b>Symfony</b><br>
-      <sub><b>233</b> PR mergées</sub><br>
+      <sub><b>234</b> PR mergées</sub><br>
       <sub><a href="https://github.com/symfony/symfony-docs">symfony-docs</a> · <a href="https://github.com/symfony/symfony">symfony</a> · <a href="https://github.com/symfony/ux">ux</a></sub>
     </td>
     <td align="center" width="25%">
@@ -89,33 +89,33 @@ un correctif à la fois, sur mon temps libre.</p>
 
 <table>
   <tr>
+    <td><img src="https://avatars.githubusercontent.com/u/547869?v=4&s=64" width="32" height="32" alt="Behat"></td>
+    <td><a href="https://github.com/Behat/Behat/pull/1918">[3.x] ci: Report deprecated usages with PHPStan</a><br><sub><a href="https://github.com/Behat/Behat">Behat/Behat</a> · aujourd'hui</sub></td>
+    <td>🟢&nbsp;ouverte</td>
+  </tr>
+  <tr>
     <td><img src="https://avatars.githubusercontent.com/u/202732?v=4&s=64" width="32" height="32" alt="KnpLabs"></td>
-    <td><a href="https://github.com/KnpLabs/KnpPaginatorBundle/pull/865">Add the knp-components subscribers to a scoped event dispatcher on Symfony 8.2</a><br><sub><a href="https://github.com/KnpLabs/KnpPaginatorBundle">KnpLabs/KnpPaginatorBundle</a> · aujourd'hui</sub></td>
+    <td><a href="https://github.com/KnpLabs/KnpPaginatorBundle/pull/865">Add the knp-components subscribers to a scoped event dispatcher on Symfony 8.2</a><br><sub><a href="https://github.com/KnpLabs/KnpPaginatorBundle">KnpLabs/KnpPaginatorBundle</a> · hier</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=64" width="32" height="32" alt="symfony"></td>
-    <td><a href="https://github.com/symfony/symfony-docs/pull/23528">[Console] Fix the link to the logging channels</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · hier</sub></td>
+    <td><a href="https://github.com/symfony/symfony-docs/pull/23528">[Console] Fix the link to the logging channels</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · il y a 2 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=64" width="32" height="32" alt="symfony"></td>
-    <td><a href="https://github.com/symfony/symfony-docs/pull/23527">[AssetMapper] Document the importmap:export-remote command</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · hier</sub></td>
+    <td><a href="https://github.com/symfony/symfony-docs/pull/23527">[AssetMapper] Document the importmap:export-remote command</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · il y a 2 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=64" width="32" height="32" alt="symfony"></td>
-    <td><a href="https://github.com/symfony/symfony-docs/pull/23526">[Translation] Document TranslatableMoney</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · hier</sub></td>
+    <td><a href="https://github.com/symfony/symfony-docs/pull/23526">[Translation] Document TranslatableMoney</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · il y a 2 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=64" width="32" height="32" alt="symfony"></td>
-    <td><a href="https://github.com/symfony/symfony-docs/pull/23525">[Cache] Document the wal option of SQLite DSNs</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · hier</sub></td>
-    <td>🟢&nbsp;ouverte</td>
-  </tr>
-  <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=64" width="32" height="32" alt="symfony"></td>
-    <td><a href="https://github.com/symfony/symfony-docs/pull/23524">[AssetMapper] Document the github_token option of importmap:audit</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · hier</sub></td>
+    <td><a href="https://github.com/symfony/symfony-docs/pull/23525">[Cache] Document the wal option of SQLite DSNs</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · il y a 2 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
 </table>
@@ -128,8 +128,8 @@ un correctif à la fois, sur mon temps libre.</p>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/symfony/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=192" width="96" height="96" alt="symfony"></a><br>
       <h3>Symfony</h3>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 5 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.0-BETA1"><code>v8.2.0-BETA1</code></a> <sub>il y a 26 jours · <a href="https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A8.2+merged%3A2026-06-23..2026-10-21">27 PR</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 6 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.0-BETA1"><code>v8.2.0-BETA1</code></a> <sub>il y a 27 jours · <a href="https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A8.2+merged%3A2026-06-23..2026-10-21">27 PR</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.49"><code>v6.4.49</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pull/67264">#67264</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.47"><code>v6.4.47</code></a> <sub>il y a 2 mois · <a href="https://github.com/symfony/symfony/pull/66359">#66359</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.46"><code>v6.4.46</code></a> <sub>il y a 2 mois · <a href="https://github.com/symfony/symfony/pull/65995">#65995</a> <a href="https://github.com/symfony/symfony/pull/66027">#66027</a></sub><br>
@@ -151,54 +151,54 @@ un correctif à la fois, sur mon temps libre.</p>
 <table>
   <tr>
     <td align="center" width="25%">
+      <a href="https://github.com/getsentry/sentry-php"><img src="https://avatars.githubusercontent.com/u/1396951?v=4&s=96" width="48" height="48" alt="getsentry"></a><br>
+      <b><a href="https://github.com/getsentry/sentry-php">getsentry/sentry-php</a></b><br>
+      🏷️ <a href="https://github.com/getsentry/sentry-php/releases/tag/4.39.0"><code>4.39.0</code></a><br>
+      <sub>aujourd'hui · 1 PR mergée</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/zenstruck/foundry"><img src="https://avatars.githubusercontent.com/u/475780?v=4&s=96" width="48" height="48" alt="zenstruck"></a><br>
+      <b><a href="https://github.com/zenstruck/foundry">zenstruck/foundry</a></b><br>
+      🏷️ <a href="https://github.com/zenstruck/foundry/releases/tag/v2.17.1"><code>v2.17.1</code></a><br>
+      <sub>aujourd'hui · 6 PR mergées</sub>
+    </td>
+    <td align="center" width="25%">
       <a href="https://github.com/webonyx/graphql-php"><img src="https://avatars.githubusercontent.com/u/10217474?v=4&s=96" width="48" height="48" alt="webonyx"></a><br>
       <b><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a></b><br>
       🏷️ <a href="https://github.com/webonyx/graphql-php/releases/tag/v15.43.0"><code>v15.43.0</code></a><br>
-      <sub>aujourd'hui · 1 PR mergée</sub>
+      <sub>hier · 1 PR mergée</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/jolicode/MediaBundle"><img src="https://avatars.githubusercontent.com/u/1436371?v=4&s=96" width="48" height="48" alt="jolicode"></a><br>
       <b><a href="https://github.com/jolicode/MediaBundle">jolicode/MediaBundle</a></b><br>
       🏷️ <a href="https://github.com/jolicode/MediaBundle/releases/tag/v0.12.0"><code>v0.12.0</code></a><br>
-      <sub>aujourd'hui · 1 PR mergée</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/phpstan/phpstan-symfony"><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=96" width="48" height="48" alt="phpstan"></a><br>
-      <b><a href="https://github.com/phpstan/phpstan-symfony">phpstan/phpstan-symfony</a></b><br>
-      🏷️ <a href="https://github.com/phpstan/phpstan-symfony/releases/tag/2.1.3"><code>2.1.3</code></a><br>
-      <sub>hier · 1 PR mergée</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/thecodingmachine/safe"><img src="https://avatars.githubusercontent.com/u/1847918?v=4&s=96" width="48" height="48" alt="thecodingmachine"></a><br>
-      <b><a href="https://github.com/thecodingmachine/safe">thecodingmachine/safe</a></b><br>
-      🏷️ <a href="https://github.com/thecodingmachine/safe/releases/tag/v3.5.0"><code>v3.5.0</code></a><br>
       <sub>hier · 1 PR mergée</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="25%">
+      <a href="https://github.com/phpstan/phpstan-symfony"><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=96" width="48" height="48" alt="phpstan"></a><br>
+      <b><a href="https://github.com/phpstan/phpstan-symfony">phpstan/phpstan-symfony</a></b><br>
+      🏷️ <a href="https://github.com/phpstan/phpstan-symfony/releases/tag/2.1.3"><code>2.1.3</code></a><br>
+      <sub>il y a 2 jours · 1 PR mergée</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/thecodingmachine/safe"><img src="https://avatars.githubusercontent.com/u/1847918?v=4&s=96" width="48" height="48" alt="thecodingmachine"></a><br>
+      <b><a href="https://github.com/thecodingmachine/safe">thecodingmachine/safe</a></b><br>
+      🏷️ <a href="https://github.com/thecodingmachine/safe/releases/tag/v3.5.0"><code>v3.5.0</code></a><br>
+      <sub>il y a 2 jours · 1 PR mergée</sub>
+    </td>
+    <td align="center" width="25%">
       <a href="https://github.com/symfony/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=96" width="48" height="48" alt="symfony"></a><br>
       <b><a href="https://github.com/symfony/symfony">symfony/symfony</a></b><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.0"><code>v8.2.0</code></a><br>
-      <sub>il y a 2 jours · 73 PR mergées</sub>
+      <sub>il y a 3 jours · 73 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/jsonrainbow/json-schema"><img src="https://avatars.githubusercontent.com/u/170307068?v=4&s=96" width="48" height="48" alt="jsonrainbow"></a><br>
       <b><a href="https://github.com/jsonrainbow/json-schema">jsonrainbow/json-schema</a></b><br>
       🏷️ <a href="https://github.com/jsonrainbow/json-schema/releases/tag/6.16.0"><code>6.16.0</code></a><br>
-      <sub>il y a 3 jours · 10 PR mergées</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/kevinpapst/TablerBundle"><img src="https://avatars.githubusercontent.com/u/533162?u=95107e7217747082aebd03e7ed44b54b01a811e3&v=4&s=96" width="48" height="48" alt="kevinpapst"></a><br>
-      <b><a href="https://github.com/kevinpapst/TablerBundle">kevinpapst/TablerBundle</a></b><br>
-      🏷️ <a href="https://github.com/kevinpapst/TablerBundle/releases/tag/2.5.0"><code>2.5.0</code></a><br>
-      <sub>il y a 3 jours · 3 PR mergées</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/zenstruck/browser"><img src="https://avatars.githubusercontent.com/u/475780?v=4&s=96" width="48" height="48" alt="zenstruck"></a><br>
-      <b><a href="https://github.com/zenstruck/browser">zenstruck/browser</a></b><br>
-      🏷️ <a href="https://github.com/zenstruck/browser/releases/tag/v1.15.0"><code>v1.15.0</code></a><br>
-      <sub>il y a 4 jours · 5 PR mergées</sub>
+      <sub>il y a 4 jours · 10 PR mergées</sub>
     </td>
   </tr>
 </table>
