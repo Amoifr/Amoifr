@@ -152,6 +152,18 @@ un correctif à la fois, sur mon temps libre.</p>
 <table>
   <tr>
     <td align="center" width="25%">
+      <a href="https://github.com/Masterminds/html5-php"><img src="https://avatars.githubusercontent.com/u/689082?v=4&s=96" width="48" height="48" alt="Masterminds"></a><br>
+      <b><a href="https://github.com/Masterminds/html5-php">Masterminds/html5-php</a></b><br>
+      🏷️ <a href="https://github.com/Masterminds/html5-php/releases/tag/2.13.0"><code>2.13.0</code></a><br>
+      <sub>aujourd'hui · 2 PR mergées</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/nelmio/NelmioSecurityBundle"><img src="https://avatars.githubusercontent.com/u/460596?v=4&s=96" width="48" height="48" alt="nelmio"></a><br>
+      <b><a href="https://github.com/nelmio/NelmioSecurityBundle">nelmio/NelmioSecurityBundle</a></b><br>
+      🏷️ <a href="https://github.com/nelmio/NelmioSecurityBundle/releases/tag/v3.9.1"><code>v3.9.1</code></a><br>
+      <sub>aujourd'hui · 2 PR mergées</sub>
+    </td>
+    <td align="center" width="25%">
       <a href="https://github.com/jolicode/MediaBundle"><img src="https://avatars.githubusercontent.com/u/1436371?v=4&s=96" width="48" height="48" alt="jolicode"></a><br>
       <b><a href="https://github.com/jolicode/MediaBundle">jolicode/MediaBundle</a></b><br>
       🏷️ <a href="https://github.com/jolicode/MediaBundle/releases/tag/v0.13.0"><code>v0.13.0</code></a><br>
@@ -163,6 +175,8 @@ un correctif à la fois, sur mon temps libre.</p>
       🏷️ <a href="https://github.com/webonyx/graphql-php/releases/tag/v15.52.5"><code>v15.52.5</code></a><br>
       <sub>aujourd'hui · 1 PR mergée</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="25%">
       <a href="https://github.com/api-platform/core"><img src="https://avatars.githubusercontent.com/u/13420081?v=4&s=96" width="48" height="48" alt="api-platform"></a><br>
       <b><a href="https://github.com/api-platform/core">api-platform/core</a></b><br>
@@ -175,8 +189,6 @@ un correctif à la fois, sur mon temps libre.</p>
       🏷️ <a href="https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.7"><code>2.1.7</code></a><br>
       <sub>aujourd'hui · 1 PR mergée</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="25%">
       <a href="https://github.com/SymfonyCasts/verify-email-bundle"><img src="https://avatars.githubusercontent.com/u/39772454?v=4&s=96" width="48" height="48" alt="SymfonyCasts"></a><br>
       <b><a href="https://github.com/SymfonyCasts/verify-email-bundle">SymfonyCasts/verify-email-bundle</a></b><br>
@@ -188,18 +200,6 @@ un correctif à la fois, sur mon temps libre.</p>
       <b><a href="https://github.com/KnpLabs/KnpPaginatorBundle">KnpLabs/KnpPaginatorBundle</a></b><br>
       🏷️ <a href="https://github.com/KnpLabs/KnpPaginatorBundle/releases/tag/v6.12.0"><code>v6.12.0</code></a><br>
       <sub>il y a 2 jours · 1 PR mergée</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/PHP-CS-Fixer/PHP-CS-Fixer"><img src="https://avatars.githubusercontent.com/u/24399959?v=4&s=96" width="48" height="48" alt="PHP-CS-Fixer"></a><br>
-      <b><a href="https://github.com/PHP-CS-Fixer/PHP-CS-Fixer">PHP-CS-Fixer/PHP-CS-Fixer</a></b><br>
-      🏷️ <a href="https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33"><code>v3.95.33</code></a><br>
-      <sub>il y a 5 jours · 2 PR mergées</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/getsentry/sentry-php"><img src="https://avatars.githubusercontent.com/u/1396951?v=4&s=96" width="48" height="48" alt="getsentry"></a><br>
-      <b><a href="https://github.com/getsentry/sentry-php">getsentry/sentry-php</a></b><br>
-      🏷️ <a href="https://github.com/getsentry/sentry-php/releases/tag/4.39.0"><code>4.39.0</code></a><br>
-      <sub>il y a 7 jours · 1 PR mergée</sub>
     </td>
   </tr>
 </table>
