@@ -89,13 +89,23 @@ un correctif à la fois, sur mon temps libre.</p>
 
 <table>
   <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
-    <td><a href="https://github.com/sulu/SuluFormBundle/pull/456">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · aujourd'hui</sub></td>
+    <td><img src="https://avatars.githubusercontent.com/u/10217474?v=4&s=64" width="32" height="32" alt="webonyx"></td>
+    <td><a href="https://github.com/webonyx/graphql-php/pull/2057">Print source lines longer than 120 characters in chunks of 80</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · aujourd'hui</sub></td>
+    <td>🟢&nbsp;ouverte</td>
+  </tr>
+  <tr>
+    <td><img src="https://avatars.githubusercontent.com/u/10217474?v=4&s=64" width="32" height="32" alt="webonyx"></td>
+    <td><a href="https://github.com/webonyx/graphql-php/pull/2056">Name the operation in NoUndefinedVariables errors only when it has a name</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · aujourd'hui</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
-    <td><a href="https://github.com/sulu/SuluFormBundle/pull/454">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · aujourd'hui</sub></td>
+    <td><a href="https://github.com/sulu/SuluFormBundle/pull/456">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · hier</sub></td>
+    <td>🟢&nbsp;ouverte</td>
+  </tr>
+  <tr>
+    <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
+    <td><a href="https://github.com/sulu/SuluFormBundle/pull/454">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · hier</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
@@ -108,16 +118,6 @@ un correctif à la fois, sur mon temps libre.</p>
     <td><a href="https://github.com/symfony/symfony-docs/pull/23586">[Messenger] Document the deprecation of the serializer option of the Redis transport</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · il y a 2 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
-  <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=64" width="32" height="32" alt="symfony"></td>
-    <td><a href="https://github.com/symfony/symfony/pull/68694">[Process] Fix disabling the output when open_basedir is set</a><br><sub><a href="https://github.com/symfony/symfony">symfony/symfony</a> · il y a 6 jours</sub></td>
-    <td>🟣&nbsp;mergée</td>
-  </tr>
-  <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/547869?v=4&s=64" width="32" height="32" alt="Behat"></td>
-    <td><a href="https://github.com/Behat/Behat/pull/1918">[3.x] ci: Report deprecated usages with PHPStan</a><br><sub><a href="https://github.com/Behat/Behat">Behat/Behat</a> · il y a 8 jours</sub></td>
-    <td>🟣&nbsp;mergée</td>
-  </tr>
 </table>
 
 ### 🔭 Dernières releases auxquelles j'ai contribué
@@ -128,12 +128,12 @@ un correctif à la fois, sur mon temps libre.</p>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/symfony/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=192" width="96" height="96" alt="symfony"></a><br>
       <h3>Symfony</h3>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 14 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v7.4.26"><code>v7.4.26</code></a> <sub>aujourd'hui · <a href="https://github.com/symfony/symfony/pull/68694">#68694</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 15 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.0-BETA1"><code>v8.2.0-BETA1</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A8.2+merged%3A2026-06-23..2026-10-21">27 PR</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.49"><code>v6.4.49</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pull/67264">#67264</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.47"><code>v6.4.47</code></a> <sub>il y a 2 mois · <a href="https://github.com/symfony/symfony/pull/66359">#66359</a></sub><br>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.46"><code>v6.4.46</code></a> <sub>il y a 2 mois · <a href="https://github.com/symfony/symfony/pull/65995">#65995</a> <a href="https://github.com/symfony/symfony/pull/66027">#66027</a></sub><br>
-      ⏳ <sub>2 PR mergées dans la prochaine release</sub><br>
+      ⏳ <sub>1 PR mergée dans la prochaine release</sub><br>
     </td>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/sulu/sulu"><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=192" width="96" height="96" alt="sulu"></a><br>
@@ -152,6 +152,18 @@ un correctif à la fois, sur mon temps libre.</p>
 <table>
   <tr>
     <td align="center" width="25%">
+      <a href="https://github.com/phpstan/phpstan-doctrine"><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=96" width="48" height="48" alt="phpstan"></a><br>
+      <b><a href="https://github.com/phpstan/phpstan-doctrine">phpstan/phpstan-doctrine</a></b><br>
+      🏷️ <a href="https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.9"><code>2.1.9</code></a><br>
+      <sub>aujourd'hui · 1 PR mergée</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/symfony/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=96" width="48" height="48" alt="symfony"></a><br>
+      <b><a href="https://github.com/symfony/symfony">symfony/symfony</a></b><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.1"><code>v8.2.1</code></a><br>
+      <sub>aujourd'hui · 75 PR mergées</sub>
+    </td>
+    <td align="center" width="25%">
       <a href="https://github.com/schmittjoh/JMSSerializerBundle"><img src="https://avatars.githubusercontent.com/u/197017?v=4&s=96" width="48" height="48" alt="schmittjoh"></a><br>
       <b><a href="https://github.com/schmittjoh/JMSSerializerBundle">schmittjoh/JMSSerializerBundle</a></b><br>
       🏷️ <a href="https://github.com/schmittjoh/JMSSerializerBundle/releases/tag/5.5.3"><code>5.5.3</code></a><br>
@@ -163,6 +175,8 @@ un correctif à la fois, sur mon temps libre.</p>
       🏷️ <a href="https://github.com/getsentry/sentry-php/releases/tag/4.40.0"><code>4.40.0</code></a><br>
       <sub>aujourd'hui · 1 PR mergée</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="25%">
       <a href="https://github.com/composer/composer"><img src="https://avatars.githubusercontent.com/u/837015?v=4&s=96" width="48" height="48" alt="composer"></a><br>
       <b><a href="https://github.com/composer/composer">composer/composer</a></b><br>
@@ -170,36 +184,22 @@ un correctif à la fois, sur mon temps libre.</p>
       <sub>aujourd'hui · 3 PR mergées</sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://github.com/phpstan/phpstan-doctrine"><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=96" width="48" height="48" alt="phpstan"></a><br>
-      <b><a href="https://github.com/phpstan/phpstan-doctrine">phpstan/phpstan-doctrine</a></b><br>
-      🏷️ <a href="https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.8"><code>2.1.8</code></a><br>
-      <sub>aujourd'hui · 1 PR mergée</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
       <a href="https://github.com/webmozarts/assert"><img src="https://avatars.githubusercontent.com/u/46774769?v=4&s=96" width="48" height="48" alt="webmozarts"></a><br>
       <b><a href="https://github.com/webmozarts/assert">webmozarts/assert</a></b><br>
       🏷️ <a href="https://github.com/webmozarts/assert/releases/tag/2.6.0"><code>2.6.0</code></a><br>
-      <sub>aujourd'hui · 2 PR mergées</sub>
+      <sub>hier · 2 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/Masterminds/html5-php"><img src="https://avatars.githubusercontent.com/u/689082?v=4&s=96" width="48" height="48" alt="Masterminds"></a><br>
       <b><a href="https://github.com/Masterminds/html5-php">Masterminds/html5-php</a></b><br>
       🏷️ <a href="https://github.com/Masterminds/html5-php/releases/tag/2.13.0"><code>2.13.0</code></a><br>
-      <sub>aujourd'hui · 2 PR mergées</sub>
+      <sub>hier · 2 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/nelmio/NelmioSecurityBundle"><img src="https://avatars.githubusercontent.com/u/460596?v=4&s=96" width="48" height="48" alt="nelmio"></a><br>
       <b><a href="https://github.com/nelmio/NelmioSecurityBundle">nelmio/NelmioSecurityBundle</a></b><br>
       🏷️ <a href="https://github.com/nelmio/NelmioSecurityBundle/releases/tag/v3.9.1"><code>v3.9.1</code></a><br>
       <sub>hier · 2 PR mergées</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/jolicode/MediaBundle"><img src="https://avatars.githubusercontent.com/u/1436371?v=4&s=96" width="48" height="48" alt="jolicode"></a><br>
-      <b><a href="https://github.com/jolicode/MediaBundle">jolicode/MediaBundle</a></b><br>
-      🏷️ <a href="https://github.com/jolicode/MediaBundle/releases/tag/v0.13.0"><code>v0.13.0</code></a><br>
-      <sub>hier · 1 PR mergée</sub>
     </td>
   </tr>
 </table>
