@@ -4,9 +4,9 @@
 un correctif à la fois, sur mon temps libre.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PR_mergées-440-8957e5?style=for-the-badge" alt="440 PR mergées">
-  <img src="https://img.shields.io/badge/projets-79-1f6feb?style=for-the-badge" alt="projets">
-  <img src="https://img.shields.io/badge/organisations-35-238636?style=for-the-badge" alt="organisations">
+  <img src="https://img.shields.io/badge/PR_mergées-441-8957e5?style=for-the-badge" alt="441 PR mergées">
+  <img src="https://img.shields.io/badge/projets-80-1f6feb?style=for-the-badge" alt="projets">
+  <img src="https://img.shields.io/badge/organisations-36-238636?style=for-the-badge" alt="organisations">
 </p>
 
 ### 🏆 Là où je contribue le plus
@@ -90,32 +90,32 @@ un correctif à la fois, sur mon temps libre.</p>
 <table>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/10217474?v=4&s=64" width="32" height="32" alt="webonyx"></td>
-    <td><a href="https://github.com/webonyx/graphql-php/pull/2058">Add the hideSuggestions option to omit suggestions from errors</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · hier</sub></td>
+    <td><a href="https://github.com/webonyx/graphql-php/pull/2058">Add the hideSuggestions option to omit suggestions from errors</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · il y a 2 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/10217474?v=4&s=64" width="32" height="32" alt="webonyx"></td>
-    <td><a href="https://github.com/webonyx/graphql-php/pull/2057">Print source lines longer than 120 characters in chunks of 80</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · hier</sub></td>
+    <td><a href="https://github.com/webonyx/graphql-php/pull/2057">Print source lines longer than 120 characters in chunks of 80</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · il y a 2 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/10217474?v=4&s=64" width="32" height="32" alt="webonyx"></td>
-    <td><a href="https://github.com/webonyx/graphql-php/pull/2056">Name the operation in NoUndefinedVariables errors only when it has a name</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · hier</sub></td>
+    <td><a href="https://github.com/webonyx/graphql-php/pull/2056">Name the operation in NoUndefinedVariables errors only when it has a name</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · il y a 2 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
-    <td><a href="https://github.com/sulu/SuluFormBundle/pull/456">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · il y a 2 jours</sub></td>
+    <td><a href="https://github.com/sulu/SuluFormBundle/pull/456">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · il y a 3 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
-    <td><a href="https://github.com/sulu/SuluFormBundle/pull/454">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · il y a 2 jours</sub></td>
+    <td><a href="https://github.com/sulu/SuluFormBundle/pull/454">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · il y a 3 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
-    <td><a href="https://github.com/sulu/sulu/pull/9353">Return every snippet area in the snippet area list</a><br><sub><a href="https://github.com/sulu/sulu">sulu/sulu</a> · il y a 4 jours</sub></td>
+    <td><a href="https://github.com/sulu/sulu/pull/9353">Return every snippet area in the snippet area list</a><br><sub><a href="https://github.com/sulu/sulu">sulu/sulu</a> · il y a 5 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
 </table>
@@ -128,8 +128,8 @@ un correctif à la fois, sur mon temps libre.</p>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/symfony/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=192" width="96" height="96" alt="symfony"></a><br>
       <h3>Symfony</h3>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v7.4.26"><code>v7.4.26</code></a> <sub>hier · <a href="https://github.com/symfony/symfony/pull/68694">#68694</a></sub><br>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 16 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v7.4.26"><code>v7.4.26</code></a> <sub>il y a 2 jours · <a href="https://github.com/symfony/symfony/pull/68694">#68694</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 17 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.0-BETA1"><code>v8.2.0-BETA1</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A8.2+merged%3A2026-06-23..2026-10-21">27 PR</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.49"><code>v6.4.49</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pull/67264">#67264</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.47"><code>v6.4.47</code></a> <sub>il y a 2 mois · <a href="https://github.com/symfony/symfony/pull/66359">#66359</a></sub><br>
@@ -138,8 +138,8 @@ un correctif à la fois, sur mon temps libre.</p>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/sulu/sulu"><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=192" width="96" height="96" alt="sulu"></a><br>
       <h3>Sulu DXP</h3>
-      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.0.12"><code>3.0.12</code></a> <sub>hier · <a href="https://github.com/sulu/sulu/pull/8926">#8926</a> <a href="https://github.com/sulu/sulu/pull/9353">#9353</a></sub><br>
-      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/2.6.29"><code>2.6.29</code></a> <sub>hier · <a href="https://github.com/sulu/sulu/pull/9241">#9241</a> <a href="https://github.com/sulu/sulu/pull/9242">#9242</a></sub><br>
+      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.0.12"><code>3.0.12</code></a> <sub>il y a 2 jours · <a href="https://github.com/sulu/sulu/pull/8926">#8926</a> <a href="https://github.com/sulu/sulu/pull/9353">#9353</a></sub><br>
+      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/2.6.29"><code>2.6.29</code></a> <sub>il y a 2 jours · <a href="https://github.com/sulu/sulu/pull/9241">#9241</a> <a href="https://github.com/sulu/sulu/pull/9242">#9242</a></sub><br>
       🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.1.0-alpha1"><code>3.1.0-alpha1</code></a> <sub>il y a 1 mois · <a href="https://github.com/sulu/sulu/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A3.1+merged%3A2026-06-01..2026-10-28">4 PR</a></sub><br>
       🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.0.11"><code>3.0.11</code></a> <sub>il y a 1 mois · <a href="https://github.com/sulu/sulu/pull/9215">#9215</a></sub><br>
       🏷️ <a href="https://github.com/sulu/sulu/releases/tag/2.6.28"><code>2.6.28</code></a> <sub>il y a 1 mois · <a href="https://github.com/sulu/sulu/pull/9077">#9077</a></sub><br>
@@ -151,54 +151,54 @@ un correctif à la fois, sur mon temps libre.</p>
 <table>
   <tr>
     <td align="center" width="25%">
+      <a href="https://github.com/php-http/client-common"><img src="https://avatars.githubusercontent.com/u/12104859?v=4&s=96" width="48" height="48" alt="php-http"></a><br>
+      <b><a href="https://github.com/php-http/client-common">php-http/client-common</a></b><br>
+      🏷️ <a href="https://github.com/php-http/client-common/releases/tag/2.7.4"><code>2.7.4</code></a><br>
+      <sub>aujourd'hui · 1 PR mergée</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/zenstruck/browser"><img src="https://avatars.githubusercontent.com/u/475780?v=4&s=96" width="48" height="48" alt="zenstruck"></a><br>
+      <b><a href="https://github.com/zenstruck/browser">zenstruck/browser</a></b><br>
+      🏷️ <a href="https://github.com/zenstruck/browser/releases/tag/v1.16.0"><code>v1.16.0</code></a><br>
+      <sub>aujourd'hui · 5 PR mergées</sub>
+    </td>
+    <td align="center" width="25%">
       <a href="https://github.com/OskarStark/doctor-rst"><img src="https://avatars.githubusercontent.com/u/995707?u=dd5209da4ffbbcbb8416314344a372311bd6982e&v=4&s=96" width="48" height="48" alt="OskarStark"></a><br>
       <b><a href="https://github.com/OskarStark/doctor-rst">OskarStark/doctor-rst</a></b><br>
       🏷️ <a href="https://github.com/OskarStark/doctor-rst/releases/tag/1.90.0"><code>1.90.0</code></a><br>
-      <sub>aujourd'hui · 8 PR mergées</sub>
+      <sub>hier · 8 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/api-platform/core"><img src="https://avatars.githubusercontent.com/u/13420081?v=4&s=96" width="48" height="48" alt="api-platform"></a><br>
       <b><a href="https://github.com/api-platform/core">api-platform/core</a></b><br>
       🏷️ <a href="https://github.com/api-platform/core/releases/tag/v5.0.14"><code>v5.0.14</code></a><br>
-      <sub>aujourd'hui · 7 PR mergées</sub>
+      <sub>hier · 7 PR mergées</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="25%">
       <a href="https://github.com/symfony/ux"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=96" width="48" height="48" alt="symfony"></a><br>
       <b><a href="https://github.com/symfony/ux">symfony/ux</a></b><br>
       🏷️ <a href="https://github.com/symfony/ux/releases/tag/v3.9.0"><code>v3.9.0</code></a><br>
-      <sub>aujourd'hui · 30 PR mergées</sub>
+      <sub>hier · 30 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/EasyCorp/EasyAdminBundle"><img src="https://avatars.githubusercontent.com/u/14944619?v=4&s=96" width="48" height="48" alt="EasyCorp"></a><br>
       <b><a href="https://github.com/EasyCorp/EasyAdminBundle">EasyCorp/EasyAdminBundle</a></b><br>
       🏷️ <a href="https://github.com/EasyCorp/EasyAdminBundle/releases/tag/v5.11.0"><code>v5.11.0</code></a><br>
-      <sub>hier · 4 PR mergées</sub>
+      <sub>il y a 2 jours · 4 PR mergées</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="25%">
       <a href="https://github.com/sulu/SuluHeadlessBundle"><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=96" width="48" height="48" alt="sulu"></a><br>
       <b><a href="https://github.com/sulu/SuluHeadlessBundle">sulu/SuluHeadlessBundle</a></b><br>
       🏷️ <a href="https://github.com/sulu/SuluHeadlessBundle/releases/tag/3.1.0-RC1"><code>3.1.0-RC1</code></a><br>
-      <sub>hier · 4 PR mergées</sub>
+      <sub>il y a 2 jours · 4 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/sulu/SuluProductBundle"><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=96" width="48" height="48" alt="sulu"></a><br>
       <b><a href="https://github.com/sulu/SuluProductBundle">sulu/SuluProductBundle</a></b><br>
       🏷️ <a href="https://github.com/sulu/SuluProductBundle/releases/tag/1.0.0-RC1"><code>1.0.0-RC1</code></a><br>
-      <sub>hier · 2 PR mergées</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/sulu/sulu"><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=96" width="48" height="48" alt="sulu"></a><br>
-      <b><a href="https://github.com/sulu/sulu">sulu/sulu</a></b><br>
-      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.1.0-RC1"><code>3.1.0-RC1</code></a><br>
-      <sub>hier · 26 PR mergées</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/getsentry/sentry-php"><img src="https://avatars.githubusercontent.com/u/1396951?v=4&s=96" width="48" height="48" alt="getsentry"></a><br>
-      <b><a href="https://github.com/getsentry/sentry-php">getsentry/sentry-php</a></b><br>
-      🏷️ <a href="https://github.com/getsentry/sentry-php/releases/tag/5.0.0"><code>5.0.0</code></a><br>
-      <sub>hier · 1 PR mergée</sub>
+      <sub>il y a 2 jours · 2 PR mergées</sub>
     </td>
   </tr>
 </table>
