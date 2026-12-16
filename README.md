@@ -89,6 +89,11 @@ un correctif à la fois, sur mon temps libre.</p>
 
 <table>
   <tr>
+    <td><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=64" width="32" height="32" alt="phpstan"></td>
+    <td><a href="https://github.com/phpstan/phpstan-src/pull/7477">Keep the getenv() return type declared by a stub when the name is not null</a><br><sub><a href="https://github.com/phpstan/phpstan-src">phpstan/phpstan-src</a> · aujourd'hui</sub></td>
+    <td>🟢&nbsp;ouverte</td>
+  </tr>
+  <tr>
     <td><img src="https://avatars.githubusercontent.com/u/10217474?v=4&s=64" width="32" height="32" alt="webonyx"></td>
     <td><a href="https://github.com/webonyx/graphql-php/pull/2058">Add the hideSuggestions option to omit suggestions from errors</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · il y a 6 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
@@ -113,11 +118,6 @@ un correctif à la fois, sur mon temps libre.</p>
     <td><a href="https://github.com/sulu/SuluFormBundle/pull/454">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · il y a 7 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
-  <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
-    <td><a href="https://github.com/sulu/sulu/pull/9353">Return every snippet area in the snippet area list</a><br><sub><a href="https://github.com/sulu/sulu">sulu/sulu</a> · il y a 9 jours</sub></td>
-    <td>🟣&nbsp;mergée</td>
-  </tr>
 </table>
 
 ### 🔭 Dernières releases auxquelles j'ai contribué
@@ -138,8 +138,8 @@ un correctif à la fois, sur mon temps libre.</p>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/sulu/sulu"><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=192" width="96" height="96" alt="sulu"></a><br>
       <h3>Sulu DXP</h3>
-      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.0.12"><code>3.0.12</code></a> <sub>il y a 5 jours · <a href="https://github.com/sulu/sulu/pull/8926">#8926</a> <a href="https://github.com/sulu/sulu/pull/9353">#9353</a></sub><br>
-      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/2.6.29"><code>2.6.29</code></a> <sub>il y a 5 jours · <a href="https://github.com/sulu/sulu/pull/9241">#9241</a> <a href="https://github.com/sulu/sulu/pull/9242">#9242</a></sub><br>
+      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.0.12"><code>3.0.12</code></a> <sub>il y a 6 jours · <a href="https://github.com/sulu/sulu/pull/8926">#8926</a> <a href="https://github.com/sulu/sulu/pull/9353">#9353</a></sub><br>
+      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/2.6.29"><code>2.6.29</code></a> <sub>il y a 6 jours · <a href="https://github.com/sulu/sulu/pull/9241">#9241</a> <a href="https://github.com/sulu/sulu/pull/9242">#9242</a></sub><br>
       🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.1.0-alpha1"><code>3.1.0-alpha1</code></a> <sub>il y a 1 mois · <a href="https://github.com/sulu/sulu/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A3.1+merged%3A2026-06-01..2026-10-28">4 PR</a></sub><br>
       🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.0.11"><code>3.0.11</code></a> <sub>il y a 1 mois · <a href="https://github.com/sulu/sulu/pull/9215">#9215</a></sub><br>
       🏷️ <a href="https://github.com/sulu/sulu/releases/tag/2.6.28"><code>2.6.28</code></a> <sub>il y a 1 mois · <a href="https://github.com/sulu/sulu/pull/9077">#9077</a></sub><br>
@@ -172,7 +172,7 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/Seldaek/monolog"><img src="https://avatars.githubusercontent.com/u/183678?v=4&s=96" width="48" height="48" alt="Seldaek"></a><br>
       <b><a href="https://github.com/Seldaek/monolog">Seldaek/monolog</a></b><br>
       🏷️ <a href="https://github.com/Seldaek/monolog/releases/tag/3.14.0"><code>3.14.0</code></a><br>
-      <sub>aujourd'hui · 2 PR mergées</sub>
+      <sub>hier · 2 PR mergées</sub>
     </td>
   </tr>
   <tr>
@@ -198,7 +198,7 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/kevinpapst/TablerBundle"><img src="https://avatars.githubusercontent.com/u/533162?u=95107e7217747082aebd03e7ed44b54b01a811e3&v=4&s=96" width="48" height="48" alt="kevinpapst"></a><br>
       <b><a href="https://github.com/kevinpapst/TablerBundle">kevinpapst/TablerBundle</a></b><br>
       🏷️ <a href="https://github.com/kevinpapst/TablerBundle/releases/tag/2.5.1"><code>2.5.1</code></a><br>
-      <sub>il y a 2 jours · 3 PR mergées</sub>
+      <sub>il y a 3 jours · 3 PR mergées</sub>
     </td>
   </tr>
 </table>
