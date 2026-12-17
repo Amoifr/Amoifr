@@ -192,7 +192,7 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/predis/predis"><img src="https://avatars.githubusercontent.com/u/69525311?v=4&s=96" width="48" height="48" alt="predis"></a><br>
       <b><a href="https://github.com/predis/predis">predis/predis</a></b><br>
       🏷️ <a href="https://github.com/predis/predis/releases/tag/v3.8.1"><code>v3.8.1</code></a><br>
-      <sub>il y a 2 jours · 1 PR mergée</sub>
+      <sub>il y a 3 jours · 1 PR mergée</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/kevinpapst/TablerBundle"><img src="https://avatars.githubusercontent.com/u/533162?u=95107e7217747082aebd03e7ed44b54b01a811e3&v=4&s=96" width="48" height="48" alt="kevinpapst"></a><br>
