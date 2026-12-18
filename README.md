@@ -186,7 +186,7 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/Seldaek/monolog"><img src="https://avatars.githubusercontent.com/u/183678?v=4&s=96" width="48" height="48" alt="Seldaek"></a><br>
       <b><a href="https://github.com/Seldaek/monolog">Seldaek/monolog</a></b><br>
       🏷️ <a href="https://github.com/Seldaek/monolog/releases/tag/3.14.0"><code>3.14.0</code></a><br>
-      <sub>hier · 2 PR mergées</sub>
+      <sub>il y a 2 jours · 2 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/EasyCorp/EasyAdminBundle"><img src="https://avatars.githubusercontent.com/u/14944619?v=4&s=96" width="48" height="48" alt="EasyCorp"></a><br>
