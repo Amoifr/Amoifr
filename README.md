@@ -4,7 +4,7 @@
 un correctif à la fois, sur mon temps libre.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PR_mergées-445-8957e5?style=for-the-badge" alt="445 PR mergées">
+  <img src="https://img.shields.io/badge/PR_mergées-446-8957e5?style=for-the-badge" alt="446 PR mergées">
   <img src="https://img.shields.io/badge/projets-80-1f6feb?style=for-the-badge" alt="projets">
   <img src="https://img.shields.io/badge/organisations-36-238636?style=for-the-badge" alt="organisations">
 </p>
@@ -58,17 +58,17 @@ un correctif à la fois, sur mon temps libre.</p>
       <sub><a href="https://github.com/symfony-tools/docs-builder">docs-builder</a> · <a href="https://github.com/symfony-tools/symfony-application">symfony-application</a> · <a href="https://github.com/symfony-tools/code-block-checker">code-block-checker</a></sub>
     </td>
     <td align="center" width="25%">
-      <a href="https://github.com/api-platform"><img src="https://avatars.githubusercontent.com/u/13420081?v=4&s=128" width="64" height="64" alt="api-platform"></a><br>
-      <b>API Platform</b><br>
+      <a href="https://github.com/phpstan"><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=128" width="64" height="64" alt="phpstan"></a><br>
+      <b>PHPStan</b><br>
       <sub><b>9</b> PR mergées</sub><br>
-      <sub><a href="https://github.com/api-platform/core">core</a> · <a href="https://github.com/api-platform/docs">docs</a></sub>
+      <sub><a href="https://github.com/phpstan/phpstan-src">phpstan-src</a> · <a href="https://github.com/phpstan/phpstan-doctrine">phpstan-doctrine</a> · <a href="https://github.com/phpstan/phpstan-symfony">phpstan-symfony</a></sub>
     </td>
   </tr>
 </table>
 
 <p>Et aussi :
+  <a href="https://github.com/api-platform"><img src="https://avatars.githubusercontent.com/u/13420081?v=4&s=56" width="28" height="28" alt="api-platform" title="api-platform : 9 PR mergées"></a>
   <a href="https://github.com/KnpLabs"><img src="https://avatars.githubusercontent.com/u/202732?v=4&s=56" width="28" height="28" alt="KnpLabs" title="KnpLabs : 8 PR mergées"></a>
-  <a href="https://github.com/phpstan"><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=56" width="28" height="28" alt="phpstan" title="phpstan : 8 PR mergées"></a>
   <a href="https://github.com/OskarStark"><img src="https://avatars.githubusercontent.com/u/995707?u=dd5209da4ffbbcbb8416314344a372311bd6982e&v=4&s=56" width="28" height="28" alt="OskarStark" title="OskarStark : 8 PR mergées"></a>
   <a href="https://github.com/liip"><img src="https://avatars.githubusercontent.com/u/166102?v=4&s=56" width="28" height="28" alt="liip" title="liip : 7 PR mergées"></a>
   <a href="https://github.com/jolicode"><img src="https://avatars.githubusercontent.com/u/1436371?v=4&s=56" width="28" height="28" alt="jolicode" title="jolicode : 7 PR mergées"></a>
@@ -91,7 +91,7 @@ un correctif à la fois, sur mon temps libre.</p>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=64" width="32" height="32" alt="phpstan"></td>
     <td><a href="https://github.com/phpstan/phpstan-src/pull/7482">Keep the subject keys in the preg_filter() return type</a><br><sub><a href="https://github.com/phpstan/phpstan-src">phpstan/phpstan-src</a> · aujourd'hui</sub></td>
-    <td>🟢&nbsp;ouverte</td>
+    <td>🟣&nbsp;mergée</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=64" width="32" height="32" alt="phpstan"></td>
@@ -115,7 +115,7 @@ un correctif à la fois, sur mon temps libre.</p>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
-    <td><a href="https://github.com/sulu/SuluFormBundle/pull/456">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · il y a 9 jours</sub></td>
+    <td><a href="https://github.com/sulu/SuluFormBundle/pull/456">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · il y a 10 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
 </table>
@@ -129,7 +129,7 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/symfony/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=192" width="96" height="96" alt="symfony"></a><br>
       <h3>Symfony</h3>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v7.4.26"><code>v7.4.26</code></a> <sub>il y a 8 jours · <a href="https://github.com/symfony/symfony/pull/68694">#68694</a></sub><br>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 23 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 24 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.0-BETA1"><code>v8.2.0-BETA1</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A8.2+merged%3A2026-06-23..2026-10-21">27 PR</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.49"><code>v6.4.49</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pull/67264">#67264</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.47"><code>v6.4.47</code></a> <sub>il y a 2 mois · <a href="https://github.com/symfony/symfony/pull/66359">#66359</a></sub><br>
@@ -151,6 +151,12 @@ un correctif à la fois, sur mon temps libre.</p>
 <table>
   <tr>
     <td align="center" width="25%">
+      <a href="https://github.com/api-platform/core"><img src="https://avatars.githubusercontent.com/u/13420081?v=4&s=96" width="48" height="48" alt="api-platform"></a><br>
+      <b><a href="https://github.com/api-platform/core">api-platform/core</a></b><br>
+      🏷️ <a href="https://github.com/api-platform/core/releases/tag/v5.1.0"><code>v5.1.0</code></a><br>
+      <sub>aujourd'hui · 7 PR mergées</sub>
+    </td>
+    <td align="center" width="25%">
       <a href="https://github.com/predis/predis"><img src="https://avatars.githubusercontent.com/u/69525311?v=4&s=96" width="48" height="48" alt="predis"></a><br>
       <b><a href="https://github.com/predis/predis">predis/predis</a></b><br>
       🏷️ <a href="https://github.com/predis/predis/releases/tag/v3.8.2"><code>v3.8.2</code></a><br>
@@ -161,12 +167,6 @@ un correctif à la fois, sur mon temps libre.</p>
       <b><a href="https://github.com/matomo-org/device-detector">matomo-org/device-detector</a></b><br>
       🏷️ <a href="https://github.com/matomo-org/device-detector/releases/tag/6.6.0"><code>6.6.0</code></a><br>
       <sub>aujourd'hui · 3 PR mergées</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/api-platform/core"><img src="https://avatars.githubusercontent.com/u/13420081?v=4&s=96" width="48" height="48" alt="api-platform"></a><br>
-      <b><a href="https://github.com/api-platform/core">api-platform/core</a></b><br>
-      🏷️ <a href="https://github.com/api-platform/core/releases/tag/v5.0.15"><code>v5.0.15</code></a><br>
-      <sub>aujourd'hui · 7 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/sulu/SuluProductBundle"><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=96" width="48" height="48" alt="sulu"></a><br>
@@ -192,13 +192,13 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/symfony/ux"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=96" width="48" height="48" alt="symfony"></a><br>
       <b><a href="https://github.com/symfony/ux">symfony/ux</a></b><br>
       🏷️ <a href="https://github.com/symfony/ux/releases/tag/v3.9.1"><code>v3.9.1</code></a><br>
-      <sub>il y a 2 jours · 30 PR mergées</sub>
+      <sub>il y a 3 jours · 30 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/symfony/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=96" width="48" height="48" alt="symfony"></a><br>
       <b><a href="https://github.com/symfony/symfony">symfony/symfony</a></b><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.2"><code>v8.2.2</code></a><br>
-      <sub>il y a 2 jours · 75 PR mergées</sub>
+      <sub>il y a 3 jours · 75 PR mergées</sub>
     </td>
   </tr>
 </table>
