@@ -89,6 +89,11 @@ un correctif à la fois, sur mon temps libre.</p>
 
 <table>
   <tr>
+    <td><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=64" width="32" height="32" alt="symfony"></td>
+    <td><a href="https://github.com/symfony/symfony-docs/pull/23729">[HttpClient] Document the deprecation of sending default credentials to other origins</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · aujourd'hui</sub></td>
+    <td>🟢&nbsp;ouverte</td>
+  </tr>
+  <tr>
     <td><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=64" width="32" height="32" alt="phpstan"></td>
     <td><a href="https://github.com/phpstan/phpstan-src/pull/7482">Keep the subject keys in the preg_filter() return type</a><br><sub><a href="https://github.com/phpstan/phpstan-src">phpstan/phpstan-src</a> · il y a 3 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
@@ -113,11 +118,6 @@ un correctif à la fois, sur mon temps libre.</p>
     <td><a href="https://github.com/webonyx/graphql-php/pull/2056">Name the operation in NoUndefinedVariables errors only when it has a name</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · il y a 11 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
-  <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
-    <td><a href="https://github.com/sulu/SuluFormBundle/pull/456">Invalidate the form cache tag instead of the contact one when a form changes</a><br><sub><a href="https://github.com/sulu/SuluFormBundle">sulu/SuluFormBundle</a> · il y a 12 jours</sub></td>
-    <td>🟣&nbsp;mergée</td>
-  </tr>
 </table>
 
 ### 🔭 Dernières releases auxquelles j'ai contribué
@@ -128,8 +128,8 @@ un correctif à la fois, sur mon temps libre.</p>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/symfony/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=192" width="96" height="96" alt="symfony"></a><br>
       <h3>Symfony</h3>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v7.4.26"><code>v7.4.26</code></a> <sub>il y a 11 jours · <a href="https://github.com/symfony/symfony/pull/68694">#68694</a></sub><br>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 26 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v7.4.26"><code>v7.4.26</code></a> <sub>il y a 12 jours · <a href="https://github.com/symfony/symfony/pull/68694">#68694</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 27 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.0-BETA1"><code>v8.2.0-BETA1</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A8.2+merged%3A2026-06-23..2026-10-21">27 PR</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.49"><code>v6.4.49</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pull/67264">#67264</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.47"><code>v6.4.47</code></a> <sub>il y a 2 mois · <a href="https://github.com/symfony/symfony/pull/66359">#66359</a></sub><br>
@@ -151,6 +151,12 @@ un correctif à la fois, sur mon temps libre.</p>
 <table>
   <tr>
     <td align="center" width="25%">
+      <a href="https://github.com/KnpLabs/KnpPaginatorBundle"><img src="https://avatars.githubusercontent.com/u/202732?v=4&s=96" width="48" height="48" alt="KnpLabs"></a><br>
+      <b><a href="https://github.com/KnpLabs/KnpPaginatorBundle">KnpLabs/KnpPaginatorBundle</a></b><br>
+      🏷️ <a href="https://github.com/KnpLabs/KnpPaginatorBundle/releases/tag/v6.13.0"><code>v6.13.0</code></a><br>
+      <sub>aujourd'hui · 1 PR mergée</sub>
+    </td>
+    <td align="center" width="25%">
       <a href="https://github.com/phpstan/phpstan-doctrine"><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=96" width="48" height="48" alt="phpstan"></a><br>
       <b><a href="https://github.com/phpstan/phpstan-doctrine">phpstan/phpstan-doctrine</a></b><br>
       🏷️ <a href="https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.10"><code>2.1.10</code></a><br>
@@ -160,45 +166,39 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/twigphp/Twig"><img src="https://avatars.githubusercontent.com/u/5296178?v=4&s=96" width="48" height="48" alt="twigphp"></a><br>
       <b><a href="https://github.com/twigphp/Twig">twigphp/Twig</a></b><br>
       🏷️ <a href="https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA3"><code>v4.0.0-BETA3</code></a><br>
-      <sub>aujourd'hui · 4 PR mergées</sub>
+      <sub>hier · 4 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/EasyCorp/EasyAdminBundle"><img src="https://avatars.githubusercontent.com/u/14944619?v=4&s=96" width="48" height="48" alt="EasyCorp"></a><br>
       <b><a href="https://github.com/EasyCorp/EasyAdminBundle">EasyCorp/EasyAdminBundle</a></b><br>
       🏷️ <a href="https://github.com/EasyCorp/EasyAdminBundle/releases/tag/v5.12.0"><code>v5.12.0</code></a><br>
-      <sub>aujourd'hui · 4 PR mergées</sub>
+      <sub>hier · 4 PR mergées</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="25%">
       <a href="https://github.com/VincentLanglet/Twig-CS-Fixer"><img src="https://avatars.githubusercontent.com/u/9052536?u=08359cb8bb095f0c36617cdfebe638faa53528ba&v=4&s=96" width="48" height="48" alt="VincentLanglet"></a><br>
       <b><a href="https://github.com/VincentLanglet/Twig-CS-Fixer">VincentLanglet/Twig-CS-Fixer</a></b><br>
       🏷️ <a href="https://github.com/VincentLanglet/Twig-CS-Fixer/releases/tag/4.2.1"><code>4.2.1</code></a><br>
       <sub>il y a 2 jours · 1 PR mergée</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="25%">
       <a href="https://github.com/jolicode/JoliTypo"><img src="https://avatars.githubusercontent.com/u/1436371?v=4&s=96" width="48" height="48" alt="jolicode"></a><br>
       <b><a href="https://github.com/jolicode/JoliTypo">jolicode/JoliTypo</a></b><br>
       🏷️ <a href="https://github.com/jolicode/JoliTypo/releases/tag/v2.1.0"><code>v2.1.0</code></a><br>
-      <sub>il y a 2 jours · 3 PR mergées</sub>
+      <sub>il y a 3 jours · 3 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/api-platform/core"><img src="https://avatars.githubusercontent.com/u/13420081?v=4&s=96" width="48" height="48" alt="api-platform"></a><br>
       <b><a href="https://github.com/api-platform/core">api-platform/core</a></b><br>
       🏷️ <a href="https://github.com/api-platform/core/releases/tag/v5.1.0"><code>v5.1.0</code></a><br>
-      <sub>il y a 2 jours · 7 PR mergées</sub>
+      <sub>il y a 3 jours · 7 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/predis/predis"><img src="https://avatars.githubusercontent.com/u/69525311?v=4&s=96" width="48" height="48" alt="predis"></a><br>
       <b><a href="https://github.com/predis/predis">predis/predis</a></b><br>
       🏷️ <a href="https://github.com/predis/predis/releases/tag/v3.8.2"><code>v3.8.2</code></a><br>
       <sub>il y a 3 jours · 1 PR mergée</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/matomo-org/device-detector"><img src="https://avatars.githubusercontent.com/u/698038?v=4&s=96" width="48" height="48" alt="matomo-org"></a><br>
-      <b><a href="https://github.com/matomo-org/device-detector">matomo-org/device-detector</a></b><br>
-      🏷️ <a href="https://github.com/matomo-org/device-detector/releases/tag/6.6.0"><code>6.6.0</code></a><br>
-      <sub>il y a 3 jours · 3 PR mergées</sub>
     </td>
   </tr>
 </table>
