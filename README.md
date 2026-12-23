@@ -100,22 +100,22 @@ un correctif à la fois, sur mon temps libre.</p>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=64" width="32" height="32" alt="phpstan"></td>
-    <td><a href="https://github.com/phpstan/phpstan-src/pull/7482">Keep the subject keys in the preg_filter() return type</a><br><sub><a href="https://github.com/phpstan/phpstan-src">phpstan/phpstan-src</a> · il y a 4 jours</sub></td>
+    <td><a href="https://github.com/phpstan/phpstan-src/pull/7482">Keep the subject keys in the preg_filter() return type</a><br><sub><a href="https://github.com/phpstan/phpstan-src">phpstan/phpstan-src</a> · il y a 5 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=64" width="32" height="32" alt="phpstan"></td>
-    <td><a href="https://github.com/phpstan/phpstan-src/pull/7477">Keep the getenv() return type declared by a stub when the name is not null</a><br><sub><a href="https://github.com/phpstan/phpstan-src">phpstan/phpstan-src</a> · il y a 6 jours</sub></td>
+    <td><a href="https://github.com/phpstan/phpstan-src/pull/7477">Keep the getenv() return type declared by a stub when the name is not null</a><br><sub><a href="https://github.com/phpstan/phpstan-src">phpstan/phpstan-src</a> · il y a 7 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/10217474?v=4&s=64" width="32" height="32" alt="webonyx"></td>
-    <td><a href="https://github.com/webonyx/graphql-php/pull/2058">Add the hideSuggestions option to omit suggestions from errors</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · il y a 12 jours</sub></td>
+    <td><a href="https://github.com/webonyx/graphql-php/pull/2058">Add the hideSuggestions option to omit suggestions from errors</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · il y a 13 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/10217474?v=4&s=64" width="32" height="32" alt="webonyx"></td>
-    <td><a href="https://github.com/webonyx/graphql-php/pull/2057">Print source lines longer than 120 characters in chunks of 80</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · il y a 12 jours</sub></td>
+    <td><a href="https://github.com/webonyx/graphql-php/pull/2057">Print source lines longer than 120 characters in chunks of 80</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · il y a 13 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
 </table>
@@ -138,8 +138,8 @@ un correctif à la fois, sur mon temps libre.</p>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/sulu/sulu"><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=192" width="96" height="96" alt="sulu"></a><br>
       <h3>Sulu DXP</h3>
-      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.0.12"><code>3.0.12</code></a> <sub>il y a 12 jours · <a href="https://github.com/sulu/sulu/pull/8926">#8926</a> <a href="https://github.com/sulu/sulu/pull/9353">#9353</a></sub><br>
-      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/2.6.29"><code>2.6.29</code></a> <sub>il y a 12 jours · <a href="https://github.com/sulu/sulu/pull/9241">#9241</a> <a href="https://github.com/sulu/sulu/pull/9242">#9242</a></sub><br>
+      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.0.12"><code>3.0.12</code></a> <sub>il y a 13 jours · <a href="https://github.com/sulu/sulu/pull/8926">#8926</a> <a href="https://github.com/sulu/sulu/pull/9353">#9353</a></sub><br>
+      🏷️ <a href="https://github.com/sulu/sulu/releases/tag/2.6.29"><code>2.6.29</code></a> <sub>il y a 13 jours · <a href="https://github.com/sulu/sulu/pull/9241">#9241</a> <a href="https://github.com/sulu/sulu/pull/9242">#9242</a></sub><br>
       🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.1.0-alpha1"><code>3.1.0-alpha1</code></a> <sub>il y a 1 mois · <a href="https://github.com/sulu/sulu/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A3.1+merged%3A2026-06-01..2026-10-28">4 PR</a></sub><br>
       🏷️ <a href="https://github.com/sulu/sulu/releases/tag/3.0.11"><code>3.0.11</code></a> <sub>il y a 1 mois · <a href="https://github.com/sulu/sulu/pull/9215">#9215</a></sub><br>
       🏷️ <a href="https://github.com/sulu/sulu/releases/tag/2.6.28"><code>2.6.28</code></a> <sub>il y a 1 mois · <a href="https://github.com/sulu/sulu/pull/9077">#9077</a></sub><br>
@@ -150,6 +150,12 @@ un correctif à la fois, sur mon temps libre.</p>
 
 <table>
   <tr>
+    <td align="center" width="25%">
+      <a href="https://github.com/SymfonyCasts/reset-password-bundle"><img src="https://avatars.githubusercontent.com/u/39772454?v=4&s=96" width="48" height="48" alt="SymfonyCasts"></a><br>
+      <b><a href="https://github.com/SymfonyCasts/reset-password-bundle">SymfonyCasts/reset-password-bundle</a></b><br>
+      🏷️ <a href="https://github.com/SymfonyCasts/reset-password-bundle/releases/tag/v1.27.0"><code>v1.27.0</code></a><br>
+      <sub>aujourd'hui · 3 PR mergées</sub>
+    </td>
     <td align="center" width="25%">
       <a href="https://github.com/SymfonyCasts/sass-bundle"><img src="https://avatars.githubusercontent.com/u/39772454?v=4&s=96" width="48" height="48" alt="SymfonyCasts"></a><br>
       <b><a href="https://github.com/SymfonyCasts/sass-bundle">SymfonyCasts/sass-bundle</a></b><br>
@@ -166,16 +172,16 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/php-http/client-common"><img src="https://avatars.githubusercontent.com/u/12104859?v=4&s=96" width="48" height="48" alt="php-http"></a><br>
       <b><a href="https://github.com/php-http/client-common">php-http/client-common</a></b><br>
       🏷️ <a href="https://github.com/php-http/client-common/releases/tag/2.8.0"><code>2.8.0</code></a><br>
-      <sub>aujourd'hui · 1 PR mergée</sub>
+      <sub>hier · 1 PR mergée</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="25%">
       <a href="https://github.com/liip/LiipImagineBundle"><img src="https://avatars.githubusercontent.com/u/166102?v=4&s=96" width="48" height="48" alt="liip"></a><br>
       <b><a href="https://github.com/liip/LiipImagineBundle">liip/LiipImagineBundle</a></b><br>
       🏷️ <a href="https://github.com/liip/LiipImagineBundle/releases/tag/2.20.0"><code>2.20.0</code></a><br>
-      <sub>aujourd'hui · 7 PR mergées</sub>
+      <sub>hier · 7 PR mergées</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="25%">
       <a href="https://github.com/KnpLabs/KnpPaginatorBundle"><img src="https://avatars.githubusercontent.com/u/202732?v=4&s=96" width="48" height="48" alt="KnpLabs"></a><br>
       <b><a href="https://github.com/KnpLabs/KnpPaginatorBundle">KnpLabs/KnpPaginatorBundle</a></b><br>
@@ -186,18 +192,12 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/phpstan/phpstan-doctrine"><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=96" width="48" height="48" alt="phpstan"></a><br>
       <b><a href="https://github.com/phpstan/phpstan-doctrine">phpstan/phpstan-doctrine</a></b><br>
       🏷️ <a href="https://github.com/phpstan/phpstan-doctrine/releases/tag/2.1.10"><code>2.1.10</code></a><br>
-      <sub>hier · 1 PR mergée</sub>
+      <sub>il y a 2 jours · 1 PR mergée</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/twigphp/Twig"><img src="https://avatars.githubusercontent.com/u/5296178?v=4&s=96" width="48" height="48" alt="twigphp"></a><br>
       <b><a href="https://github.com/twigphp/Twig">twigphp/Twig</a></b><br>
       🏷️ <a href="https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA3"><code>v4.0.0-BETA3</code></a><br>
-      <sub>il y a 2 jours · 4 PR mergées</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/EasyCorp/EasyAdminBundle"><img src="https://avatars.githubusercontent.com/u/14944619?v=4&s=96" width="48" height="48" alt="EasyCorp"></a><br>
-      <b><a href="https://github.com/EasyCorp/EasyAdminBundle">EasyCorp/EasyAdminBundle</a></b><br>
-      🏷️ <a href="https://github.com/EasyCorp/EasyAdminBundle/releases/tag/v5.12.0"><code>v5.12.0</code></a><br>
       <sub>il y a 2 jours · 4 PR mergées</sub>
     </td>
   </tr>
