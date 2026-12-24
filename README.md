@@ -89,13 +89,23 @@ un correctif à la fois, sur mon temps libre.</p>
 
 <table>
   <tr>
+    <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
+    <td><a href="https://github.com/sulu/SuluMcpBundle/pull/101">Fix the test application for Sulu 3.1 and the PHPStan 2.4 errors</a><br><sub><a href="https://github.com/sulu/SuluMcpBundle">sulu/SuluMcpBundle</a> · aujourd'hui</sub></td>
+    <td>🟢&nbsp;ouverte</td>
+  </tr>
+  <tr>
+    <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
+    <td><a href="https://github.com/sulu/SuluMcpBundle/pull/100">Tell to delete the files of the symfony/mcp-bundle recipe in the README</a><br><sub><a href="https://github.com/sulu/SuluMcpBundle">sulu/SuluMcpBundle</a> · aujourd'hui</sub></td>
+    <td>🟢&nbsp;ouverte</td>
+  </tr>
+  <tr>
     <td><img src="https://avatars.githubusercontent.com/u/837015?v=4&s=64" width="32" height="32" alt="composer"></td>
-    <td><a href="https://github.com/composer/composer/pull/13449">Add --no-locked-blocking to keep locked versions of unlisted packages despite blocking</a><br><sub><a href="https://github.com/composer/composer">composer/composer</a> · aujourd'hui</sub></td>
+    <td><a href="https://github.com/composer/composer/pull/13449">Add --no-locked-blocking to keep locked versions of unlisted packages despite blocking</a><br><sub><a href="https://github.com/composer/composer">composer/composer</a> · hier</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=64" width="32" height="32" alt="symfony"></td>
-    <td><a href="https://github.com/symfony/symfony-docs/pull/23729">[HttpClient] Document the deprecation of sending default credentials to other origins</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · hier</sub></td>
+    <td><a href="https://github.com/symfony/symfony-docs/pull/23729">[HttpClient] Document the deprecation of sending default credentials to other origins</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · il y a 2 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
   <tr>
@@ -108,16 +118,6 @@ un correctif à la fois, sur mon temps libre.</p>
     <td><a href="https://github.com/phpstan/phpstan-src/pull/7477">Keep the getenv() return type declared by a stub when the name is not null</a><br><sub><a href="https://github.com/phpstan/phpstan-src">phpstan/phpstan-src</a> · il y a 7 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
-  <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/10217474?v=4&s=64" width="32" height="32" alt="webonyx"></td>
-    <td><a href="https://github.com/webonyx/graphql-php/pull/2058">Add the hideSuggestions option to omit suggestions from errors</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · il y a 13 jours</sub></td>
-    <td>🟢&nbsp;ouverte</td>
-  </tr>
-  <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/10217474?v=4&s=64" width="32" height="32" alt="webonyx"></td>
-    <td><a href="https://github.com/webonyx/graphql-php/pull/2057">Print source lines longer than 120 characters in chunks of 80</a><br><sub><a href="https://github.com/webonyx/graphql-php">webonyx/graphql-php</a> · il y a 13 jours</sub></td>
-    <td>🟣&nbsp;mergée</td>
-  </tr>
 </table>
 
 ### 🔭 Dernières releases auxquelles j'ai contribué
@@ -128,8 +128,8 @@ un correctif à la fois, sur mon temps libre.</p>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/symfony/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=192" width="96" height="96" alt="symfony"></a><br>
       <h3>Symfony</h3>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v7.4.26"><code>v7.4.26</code></a> <sub>il y a 13 jours · <a href="https://github.com/symfony/symfony/pull/68694">#68694</a></sub><br>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 28 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v7.4.26"><code>v7.4.26</code></a> <sub>il y a 14 jours · <a href="https://github.com/symfony/symfony/pull/68694">#68694</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 29 jours · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.0-BETA1"><code>v8.2.0-BETA1</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A8.2+merged%3A2026-06-23..2026-10-21">27 PR</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.49"><code>v6.4.49</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pull/67264">#67264</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.47"><code>v6.4.47</code></a> <sub>il y a 2 mois · <a href="https://github.com/symfony/symfony/pull/66359">#66359</a></sub><br>
@@ -160,13 +160,13 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/SymfonyCasts/sass-bundle"><img src="https://avatars.githubusercontent.com/u/39772454?v=4&s=96" width="48" height="48" alt="SymfonyCasts"></a><br>
       <b><a href="https://github.com/SymfonyCasts/sass-bundle">SymfonyCasts/sass-bundle</a></b><br>
       🏷️ <a href="https://github.com/SymfonyCasts/sass-bundle/releases/tag/v0.11.0"><code>v0.11.0</code></a><br>
-      <sub>aujourd'hui · 4 PR mergées</sub>
+      <sub>hier · 4 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/zenstruck/foundry"><img src="https://avatars.githubusercontent.com/u/475780?v=4&s=96" width="48" height="48" alt="zenstruck"></a><br>
       <b><a href="https://github.com/zenstruck/foundry">zenstruck/foundry</a></b><br>
       🏷️ <a href="https://github.com/zenstruck/foundry/releases/tag/v2.18.0"><code>v2.18.0</code></a><br>
-      <sub>aujourd'hui · 6 PR mergées</sub>
+      <sub>hier · 6 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/php-http/client-common"><img src="https://avatars.githubusercontent.com/u/12104859?v=4&s=96" width="48" height="48" alt="php-http"></a><br>
@@ -186,7 +186,7 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/KnpLabs/KnpPaginatorBundle"><img src="https://avatars.githubusercontent.com/u/202732?v=4&s=96" width="48" height="48" alt="KnpLabs"></a><br>
       <b><a href="https://github.com/KnpLabs/KnpPaginatorBundle">KnpLabs/KnpPaginatorBundle</a></b><br>
       🏷️ <a href="https://github.com/KnpLabs/KnpPaginatorBundle/releases/tag/v6.13.0"><code>v6.13.0</code></a><br>
-      <sub>hier · 1 PR mergée</sub>
+      <sub>il y a 2 jours · 1 PR mergée</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/phpstan/phpstan-doctrine"><img src="https://avatars.githubusercontent.com/u/16435710?v=4&s=96" width="48" height="48" alt="phpstan"></a><br>
@@ -198,7 +198,7 @@ un correctif à la fois, sur mon temps libre.</p>
       <a href="https://github.com/twigphp/Twig"><img src="https://avatars.githubusercontent.com/u/5296178?v=4&s=96" width="48" height="48" alt="twigphp"></a><br>
       <b><a href="https://github.com/twigphp/Twig">twigphp/Twig</a></b><br>
       🏷️ <a href="https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA3"><code>v4.0.0-BETA3</code></a><br>
-      <sub>il y a 2 jours · 4 PR mergées</sub>
+      <sub>il y a 3 jours · 4 PR mergées</sub>
     </td>
   </tr>
 </table>
