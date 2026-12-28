@@ -4,7 +4,7 @@
 un correctif à la fois, sur mon temps libre.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PR_mergées-448-8957e5?style=for-the-badge" alt="448 PR mergées">
+  <img src="https://img.shields.io/badge/PR_mergées-449-8957e5?style=for-the-badge" alt="449 PR mergées">
   <img src="https://img.shields.io/badge/projets-80-1f6feb?style=for-the-badge" alt="projets">
   <img src="https://img.shields.io/badge/organisations-36-238636?style=for-the-badge" alt="organisations">
 </p>
@@ -16,7 +16,7 @@ un correctif à la fois, sur mon temps libre.</p>
     <td align="center" width="25%">
       <a href="https://github.com/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=128" width="64" height="64" alt="symfony"></a><br>
       <b>Symfony</b><br>
-      <sub><b>241</b> PR mergées</sub><br>
+      <sub><b>242</b> PR mergées</sub><br>
       <sub><a href="https://github.com/symfony/symfony-docs">symfony-docs</a> · <a href="https://github.com/symfony/symfony">symfony</a> · <a href="https://github.com/symfony/ux">ux</a></sub>
     </td>
     <td align="center" width="25%">
@@ -133,7 +133,7 @@ un correctif à la fois, sur mon temps libre.</p>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.0-BETA1"><code>v8.2.0-BETA1</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A8.2+merged%3A2026-06-23..2026-10-21">27 PR</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.49"><code>v6.4.49</code></a> <sub>il y a 2 mois · <a href="https://github.com/symfony/symfony/pull/67264">#67264</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.47"><code>v6.4.47</code></a> <sub>il y a 2 mois · <a href="https://github.com/symfony/symfony/pull/66359">#66359</a></sub><br>
-      ⏳ <sub>1 PR mergée dans la prochaine release</sub><br>
+      ⏳ <sub>2 PR mergées dans la prochaine release</sub><br>
     </td>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/sulu/sulu"><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=192" width="96" height="96" alt="sulu"></a><br>
