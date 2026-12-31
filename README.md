@@ -90,22 +90,22 @@ un correctif à la fois, sur mon temps libre.</p>
 <table>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
-    <td><a href="https://github.com/sulu/SuluMcpBundle/pull/101">Fix the test application for Sulu 3.1 and the PHPStan 2.4 errors</a><br><sub><a href="https://github.com/sulu/SuluMcpBundle">sulu/SuluMcpBundle</a> · il y a 6 jours</sub></td>
+    <td><a href="https://github.com/sulu/SuluMcpBundle/pull/101">Fix the test application for Sulu 3.1 and the PHPStan 2.4 errors</a><br><sub><a href="https://github.com/sulu/SuluMcpBundle">sulu/SuluMcpBundle</a> · il y a 7 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/5717006?v=4&s=64" width="32" height="32" alt="sulu"></td>
-    <td><a href="https://github.com/sulu/SuluMcpBundle/pull/100">Tell to delete the files of the symfony/mcp-bundle recipe in the README</a><br><sub><a href="https://github.com/sulu/SuluMcpBundle">sulu/SuluMcpBundle</a> · il y a 6 jours</sub></td>
+    <td><a href="https://github.com/sulu/SuluMcpBundle/pull/100">Tell to delete the files of the symfony/mcp-bundle recipe in the README</a><br><sub><a href="https://github.com/sulu/SuluMcpBundle">sulu/SuluMcpBundle</a> · il y a 7 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/837015?v=4&s=64" width="32" height="32" alt="composer"></td>
-    <td><a href="https://github.com/composer/composer/pull/13449">Add --no-locked-blocking to keep locked versions of unlisted packages despite blocking</a><br><sub><a href="https://github.com/composer/composer">composer/composer</a> · il y a 7 jours</sub></td>
+    <td><a href="https://github.com/composer/composer/pull/13449">Add --no-locked-blocking to keep locked versions of unlisted packages despite blocking</a><br><sub><a href="https://github.com/composer/composer">composer/composer</a> · il y a 8 jours</sub></td>
     <td>🟢&nbsp;ouverte</td>
   </tr>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=64" width="32" height="32" alt="symfony"></td>
-    <td><a href="https://github.com/symfony/symfony-docs/pull/23729">[HttpClient] Document the deprecation of sending default credentials to other origins</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · il y a 8 jours</sub></td>
+    <td><a href="https://github.com/symfony/symfony-docs/pull/23729">[HttpClient] Document the deprecation of sending default credentials to other origins</a><br><sub><a href="https://github.com/symfony/symfony-docs">symfony/symfony-docs</a> · il y a 9 jours</sub></td>
     <td>🟣&nbsp;mergée</td>
   </tr>
   <tr>
@@ -128,7 +128,7 @@ un correctif à la fois, sur mon temps libre.</p>
     <td align="center" width="50%" valign="top">
       <a href="https://github.com/symfony/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=192" width="96" height="96" alt="symfony"></a><br>
       <h3>Symfony</h3>
-      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v7.4.26"><code>v7.4.26</code></a> <sub>il y a 20 jours · <a href="https://github.com/symfony/symfony/pull/68694">#68694</a></sub><br>
+      🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v7.4.26"><code>v7.4.26</code></a> <sub>il y a 21 jours · <a href="https://github.com/symfony/symfony/pull/68694">#68694</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.51"><code>v6.4.51</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pull/68075">#68075</a> <a href="https://github.com/symfony/symfony/pull/68076">#68076</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.0-BETA1"><code>v8.2.0-BETA1</code></a> <sub>il y a 1 mois · <a href="https://github.com/symfony/symfony/pulls?q=is%3Apr+is%3Amerged+author%3AAmoifr+base%3A8.2+merged%3A2026-06-23..2026-10-21">27 PR</a></sub><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v6.4.49"><code>v6.4.49</code></a> <sub>il y a 2 mois · <a href="https://github.com/symfony/symfony/pull/67264">#67264</a></sub><br>
@@ -151,10 +151,16 @@ un correctif à la fois, sur mon temps libre.</p>
 <table>
   <tr>
     <td align="center" width="25%">
+      <a href="https://github.com/EasyCorp/EasyAdminBundle"><img src="https://avatars.githubusercontent.com/u/14944619?v=4&s=96" width="48" height="48" alt="EasyCorp"></a><br>
+      <b><a href="https://github.com/EasyCorp/EasyAdminBundle">EasyCorp/EasyAdminBundle</a></b><br>
+      🏷️ <a href="https://github.com/EasyCorp/EasyAdminBundle/releases/tag/v5.14.0"><code>v5.14.0</code></a><br>
+      <sub>aujourd'hui · 4 PR mergées</sub>
+    </td>
+    <td align="center" width="25%">
       <a href="https://github.com/symfony/symfony"><img src="https://avatars.githubusercontent.com/u/143937?v=4&s=96" width="48" height="48" alt="symfony"></a><br>
       <b><a href="https://github.com/symfony/symfony">symfony/symfony</a></b><br>
       🏷️ <a href="https://github.com/symfony/symfony/releases/tag/v8.2.3"><code>v8.2.3</code></a><br>
-      <sub>aujourd'hui · 76 PR mergées</sub>
+      <sub>hier · 76 PR mergées</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/SymfonyCasts/reset-password-bundle"><img src="https://avatars.githubusercontent.com/u/39772454?v=4&s=96" width="48" height="48" alt="SymfonyCasts"></a><br>
@@ -168,37 +174,31 @@ un correctif à la fois, sur mon temps libre.</p>
       🏷️ <a href="https://github.com/Masterminds/html5-php/releases/tag/2.15.1"><code>2.15.1</code></a><br>
       <sub>il y a 2 jours · 2 PR mergées</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="25%">
       <a href="https://github.com/predis/predis"><img src="https://avatars.githubusercontent.com/u/69525311?v=4&s=96" width="48" height="48" alt="predis"></a><br>
       <b><a href="https://github.com/predis/predis">predis/predis</a></b><br>
       🏷️ <a href="https://github.com/predis/predis/releases/tag/v3.9.0"><code>v3.9.0</code></a><br>
       <sub>il y a 2 jours · 1 PR mergée</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="25%">
       <a href="https://github.com/jolicode/MediaBundle"><img src="https://avatars.githubusercontent.com/u/1436371?v=4&s=96" width="48" height="48" alt="jolicode"></a><br>
       <b><a href="https://github.com/jolicode/MediaBundle">jolicode/MediaBundle</a></b><br>
       🏷️ <a href="https://github.com/jolicode/MediaBundle/releases/tag/v0.14.0"><code>v0.14.0</code></a><br>
-      <sub>il y a 2 jours · 1 PR mergée</sub>
+      <sub>il y a 3 jours · 1 PR mergée</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/php-http/client-common"><img src="https://avatars.githubusercontent.com/u/12104859?v=4&s=96" width="48" height="48" alt="php-http"></a><br>
       <b><a href="https://github.com/php-http/client-common">php-http/client-common</a></b><br>
       🏷️ <a href="https://github.com/php-http/client-common/releases/tag/2.8.1"><code>2.8.1</code></a><br>
-      <sub>il y a 2 jours · 1 PR mergée</sub>
+      <sub>il y a 3 jours · 1 PR mergée</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://github.com/api-platform/core"><img src="https://avatars.githubusercontent.com/u/13420081?v=4&s=96" width="48" height="48" alt="api-platform"></a><br>
       <b><a href="https://github.com/api-platform/core">api-platform/core</a></b><br>
       🏷️ <a href="https://github.com/api-platform/core/releases/tag/v5.1.1"><code>v5.1.1</code></a><br>
-      <sub>il y a 2 jours · 7 PR mergées</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/EasyCorp/EasyAdminBundle"><img src="https://avatars.githubusercontent.com/u/14944619?v=4&s=96" width="48" height="48" alt="EasyCorp"></a><br>
-      <b><a href="https://github.com/EasyCorp/EasyAdminBundle">EasyCorp/EasyAdminBundle</a></b><br>
-      🏷️ <a href="https://github.com/EasyCorp/EasyAdminBundle/releases/tag/v5.13.0"><code>v5.13.0</code></a><br>
-      <sub>il y a 3 jours · 4 PR mergées</sub>
+      <sub>il y a 3 jours · 7 PR mergées</sub>
     </td>
   </tr>
 </table>
